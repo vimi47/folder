@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    </head>
+    <body ng-app="myapp">
+        <div ng-controller="mycontroller">
+            <h2>FORM</h2>
+            <label>Name</label>
+            <input ng-model="name">
+            <label>Age</label>
+            <input ng-model="age">
+            <label>Course</label>
+            <input ng-model="course">
+            <button id="submitBtn" ng-click="submit()">SUBMIT</button>
+            <button id="listBtn" ng-click="list()">Click to see students list</button>
+            <div ng-show="showlist">
+                <input ng-model="searchname" placeholder="enter name to search">
+                <ul>
+                    <li ng-repeat="s in students|filter:{name:searchname}">{{s.name}}, {{s.age}}, {{s.course}}
+                    <button ng-click="deletestudent(s.name)">Delete</button>
+                    <button ng-click="editStudent(s)">Edit</button>
+                </li>
+                </ul>
+            </div>
+        </div>
+    </body>
+</html>

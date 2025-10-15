@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="tasks.xsl"?>
+
+<tasks>
+  <task id="1">
+    <name>Complete Assignment</name>
+    <status>done</status>
+  </task>
+  <task id="2">
+    <name>Prepare Presentation</name>
+    <status>pending</status>
+  </task>
+  <task id="3">
+    <name>Submit Report</name>
+    <status>done</status>
+  </task>
+</tasks>
